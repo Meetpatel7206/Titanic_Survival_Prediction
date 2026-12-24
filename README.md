@@ -93,6 +93,3 @@ The Random Forest model predicted the survival of a new passenger.
 ## 👨‍💻 Author
 **Meet Patel**
 
-
-## ⚠️ Disclaimer
-This project is developed for educational and learning purposes.
